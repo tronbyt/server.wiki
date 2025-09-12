@@ -86,4 +86,4 @@ Check your device!
 
 It should be displaying something now!
 
-NEXT: [Adding apps](TronbytManager.md)
+NEXT: Adding apps via [[TronbytManager]]
