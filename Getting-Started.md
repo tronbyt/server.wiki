@@ -32,6 +32,9 @@ This message is shown because there isn't proof your computer's identity has bee
 
 [Video tutorial to deploy on Render.com](https://youtube.com/watch?v=2WfVaeX7BTk&feature=youtu.be)
 
+* When using Render.com, the Tronbyt server will restart if a device doesn't talk to it for a long time.
+  * This will erase your device and app list. Be sure to back them up by going into "Edit device" and "Export configuration" to save the configuration and "Restore configuration" to bring it back.
+  * It can also restart if more than 500mb of memory is used, but this should be much rarer. 
 
 ## Device Setup
 
