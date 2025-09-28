@@ -55,8 +55,7 @@ This will take you back to the Home screen. Select "Firmware".
 
 Enter your WiFi network name and password. 
 
-NOTE: If you have a Tidbyt Gen2, check the "swap colors" box. 
-If you have a Tidbyt Gen1, don't check it yet, but remember it's here. 
+NOTE: If you have a Tidbyt Gen1, note the "Swap Colors" checkbox.  Don't check it yet, but remember it's here. 
 You might need to redo this step if the colors don't look right on your device. 
 
 Press "Generate Firmware file".
@@ -88,5 +87,7 @@ You might need to scroll up to confirm.
 Check your device! 
 
 It should be displaying something now!
+
+If you need to change your WiFi credentials or image url after flashing you can achieve this by using the WiFi config portal.  This video shows how to do it [Tronbyt WiFi Setup Portal](https://www.youtube.com/watch?v=OAWUCG-HRDs)
 
 NEXT: Adding apps via [[TronbytManager]]
