@@ -85,6 +85,8 @@ Press "Flash ESP".
 It will take a minute or two, but eventually it will say "Done! Flashing is complete! Showing logs" and then a bunch more information will scroll past in the console window.
 You might need to scroll up to confirm.
 
+If you have trouble with this step and you have a Tidbyt Gen 1, see ["Error when trying to flash new firmware"](https://github.com/tronbyt/server/wiki/Device-Specific-Notes#error-when-trying-to-flash-new-firmware)
+
 Check your device! 
 
 It should be displaying something now!
