@@ -19,7 +19,7 @@ In order to use Tronbyt, you need:
 If the server is not running, the device will not update with new images. 
 This can be in the form of:
 
- 1) Software you run yourself at home on an always-on computer, like a Raspberry Pi or a PC that never turns off. [Instructions]()
+ 1) Software you run yourself at home on an always-on computer, like a Raspberry Pi (see [[Device Specific Notes]]) or a PC that never turns off. [Instructions]()
  1) Software running on a free hosting service on the internet, such as Render.com [Instructions](). 
 Note: This is prone to lots of restarts and needed to re-do app configurations.
 
@@ -31,7 +31,7 @@ Supported devices are:
  * Tidbyt Gen 2
  * Raspberry Pi connected to a 64 x 32 matrix LED
  * Pixoticker (not recommended)
- * Tronbyt S3
+ * Tronbyt S3 (See [[Device Specific Notes]] for additional configuration information)
 
 This process will involve:
 * Opening and executing commands via terminal (Windows/Mac)
