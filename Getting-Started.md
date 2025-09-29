@@ -19,6 +19,7 @@ Using a free service might be easier initially. However, Render.com will reboot 
 
 Running Tronbyt yourself requires some expertise, but nothing overly complex.
 [Self-hosting instructions](https://github.com/tronbyt/server?tab=readme-ov-file#prerequisites)
+If you are planning to run Tronbyt on a Raspberry Pi, specific instructions can be found at [[Device Specific Notes]].
 
 Your server can be accessed by opening a web browser and typing:
 * ```localhost:8000``` if you are on the computer running the code
