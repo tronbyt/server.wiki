@@ -59,3 +59,21 @@ You can obtain a [TronByt device](https://pixohardware.store/product/tronbyt-dev
 The firmware has a rudimentary wifi config portal page that can be accessed by joining the TRONBYT-CONFIG network and navigating to http://10.10.0.1
  
 [WiFi Config Portal How-To Video](https://www.youtube.com/watch?v=OAWUCG-HRDs)
+
+# Tidbyt Gen 1 Devices
+
+## Troubleshooting
+
+### "ESP not in boot mode" when trying to flash new firmware
+
+If you are trying to flash new firmware to your Tidbyt Gen1 device and the flashing console shows an error like:
+``` Unexpected error: ESP is not in flash boot mode. If your board has a flashing pin, try again while keeping it pressed. ```
+``` Failed to connect to Espressif device: Wrong boot mode detected (0x13)! The chip needs to be in download mode. ```
+This is a known issue with some Tidbyts, possibly due to 'factory second' status. 
+
+
+There are two possible resolutions:
+1) Use a USB-A to USB-C cable instead of a USB-C to USB-C cable, especially through a USB hub. Also try using a different USB cable. 
+2) You can also open the Tidbyt and use tweezers to ground the pin on the chip indicated here:
+<img width="550" height="549" alt="image" src="https://github.com/user-attachments/assets/dda4ce93-df6f-4504-b4ff-8483a049268e" />
+
