@@ -76,7 +76,7 @@ This is a known issue with some Tidbyts, possibly due to 'factory second' status
 
 
 There are two possible resolutions:
-1) Use a USB-A to USB-C cable instead of a USB-C to USB-C cable, especially through a USB hub. Also try using a different USB cable. 
+1) Use a USB-A to USB-C cable instead of a USB-C to USB-C cable, especially through a USB hub. Also try using a different USB cable or different ports on your PC. 
 2) You can also open the Tidbyt and use tweezers to ground the pin on the chip indicated here:
 <img width="550" height="549" alt="image" src="https://github.com/user-attachments/assets/dda4ce93-df6f-4504-b4ff-8483a049268e" />
 
