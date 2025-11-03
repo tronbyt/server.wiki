@@ -80,3 +80,16 @@ There are two possible resolutions:
 2) You can also open the Tidbyt and use tweezers to ground the pin on the chip indicated here:
 <img width="550" height="549" alt="image" src="https://github.com/user-attachments/assets/dda4ce93-df6f-4504-b4ff-8483a049268e" />
 
+
+# Kubernetes
+
+## Liveness Probe
+
+You can configure a liveness probe for Kubernetes by sending an HTTP request to /health
+```
+livenessProbe:
+          failureThreshold: 10000
+          httpGet:
+            path: /health
+            port: 8000
+```
