@@ -64,7 +64,7 @@ If you are upgrading from an earlier version of Tronbyt Server (earlier than ver
 2. Adjust the permissions of the existing data files:
 
    ```sh
-   docker compose run --rm --user=0 --entrypoint="" web chown -R tronbyt:tronbyt -f /app/system-apps.json /app/system-apps /app/tronbyt_server/static/apps /app/tronbyt_server/webp /app/users
+   docker compose run --rm --user=0 --entrypoint="" web chown -R tronbyt:tronbyt -f /app/data /app/users
    ```
 
 3. Update your Compose file to include the following line under the service definition:
