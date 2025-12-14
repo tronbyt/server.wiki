@@ -2,7 +2,7 @@
 
 A Raspberry Pi is suitable for running Tronbit, as long as it has sufficient RAM. 
 Check which device you have on the [Raspberry Pi product series page](https://www.raspberrypi.com/news/raspberry-pi-product-series-explained/) and ensure you have > 512MB of memory, such as 1gb. 
-512 gb may be suitable with some additional configuration. 
+512 mb may be suitable with some additional configuration. 
 A 64 bit OS is highly recommended.
 
 ## Deploying Tronbyt Manager to a Raspberry Pi
