@@ -9,7 +9,7 @@ A 64 bit OS is highly recommended.
 
 ### Basic setup
 
-If you are starting fresh, use the [Raspberry Pi imager](https://www.raspberrypi.com/software/) to install the Raspberry Pi OS 964-bit) onto an SD card.
+If you are starting fresh, use the [Raspberry Pi imager](https://www.raspberrypi.com/software/) to install the Raspberry Pi OS 64-bit) onto an SD card.
 Be sure to apply [OS customization settings](https://www.raspberrypi.com/documentation/computers/getting-started.html#advanced-options) to allow your Pi to connect to WiFi, and note the hostname, username and password set.
 
 After putting the SD card into the Pi and booting it, you can connect to the Pi remotely via SSH. 
