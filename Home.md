@@ -20,8 +20,8 @@ If the server is not running, the device will not update with new images.
 This can be in the form of:
 
  1) Software you run yourself at home on an always-on computer, like a Raspberry Pi (see [[Device Specific Notes]]) or a PC that never turns off. [Instructions]()
- 1) Software running on a free hosting service on the internet, such as Render.com [Instructions](). 
-Note: This is prone to lots of restarts and needed to re-do app configurations.
+ 1) Software running on a hosting service on the internet, such as railway.com [Railway Tronbyt Deploy](https://railway.com/deploy/tronbyt). 
+
 
 
 **A device that can talk to the Tronbyt server and display images**. 
