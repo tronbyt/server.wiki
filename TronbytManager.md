@@ -43,10 +43,14 @@ New users cannot do these things, but they can add devices and apps.
 
 **System app repo**: This is the "master list" of apps. 
 Default is https://github.com/tronbyt/apps
+
 Refresh will refresh the app listings and code for the apps that are currently deployed. 
 
 **Custom app repo**: This is used to supplement the master list. 
 If you are developing a new app, you can point Tronbyt here and your new app will show up in the app listing without having to be accepted into the system app repo.
+The repo should have apps in an ```apps``` subdirectory and each app into its own directory.
+For an example, see [https://github.com/motoridersd/HomeAssistant-Tidbyt](https://github.com/motoridersd/HomeAssistant-Tidbyt).
+
 Refresh will refresh the app listings and code for the apps that are currently deployed.
 
 **API Key**: This can be used to allow other apps like HomeAssistant to control aspects of your account or devices. 
