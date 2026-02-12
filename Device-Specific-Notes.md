@@ -18,7 +18,11 @@ Otherwise, [you will need to install 3rd party software like PuTTY](https://www.
 [Open a command prompt](https://www.howtogeek.com/235101/10-ways-to-open-the-command-prompt-in-windows-10/) and type:
 ``` ssh username@hostname ``` followed by the password, where ```username``` ```hostname``` and the password are all the items you configured during the pi setup. 
 
-### Installing prerequisites
+### Automatic install script
+``` curl -fsSL https://raw.githubusercontent.com/tronbyt/server-docker-compose/main/rpi_setup.sh | bash ```
+
+
+### Manual Installing prerequisites
 
 On your Pi, type or copy/paste the following commands:
 ```
