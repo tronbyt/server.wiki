@@ -70,11 +70,15 @@ The firmware has a rudimentary wifi config portal page that can be accessed by j
 
 ### Error when trying to flash new firmware
 
-If you are trying to flash new firmware to your Tidbyt Gen1 device and the flashing console shows an error like:
+If you are trying to flash new firmware to your Tidbyt Gen1 device and the flashing console shows an like one of the following:
 
 ``` Unexpected error: ESP is not in flash boot mode. If your board has a flashing pin, try again while keeping it pressed. ```
 
 ``` Failed to connect to Espressif device: Wrong boot mode detected (0x13)! The chip needs to be in download mode. ```
+
+``` Port disconnected during reset attempt ```
+
+``` Couldn't sync to ESP. Try resetting manually. Last error: Couldn't sync to ESP ```
 
 This is a known issue with some Tidbyts, possibly due to 'factory second' status. 
 
